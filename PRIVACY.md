@@ -16,19 +16,23 @@ The publisher collects and retains no data from your use of the launcher. Your i
 
 Library discovery reads local game folders, installed versions, Steam library manifests and instance files to show games and launch choices. Preferences, selected profiles, local paths, play history, game files, mod metadata, worlds, screenshots, logs and backups can remain on your device. Downloads and file checks can create caches, temporary files and copies in your browser’s download folder.
 
-When you add an account, the launcher uses a local identifier, profile name and ID, skin and cape metadata, ownership or subscription status, sign-in state and refresh time. For continued sign-in it uses Microsoft refresh tokens and Minecraft game tokens with expiry information. On Linux and macOS the supported private-file backend can store these in user-restricted local files. File permissions do not encrypt the contents. On Windows the current account store lasts only for the running session. The launcher displays a notice when using temporary account storage.
+Cockpit Launcher uses your Minecraft profile to show which account you selected and checks your access to Java Edition before starting the game. It keeps a local account record and sign-in credentials so it can renew your session without asking you to sign in each time. The launcher never asks for or stores your Microsoft password.
+
+On Linux and macOS, the launcher stores account records and credentials in local files restricted to your user account. The launcher does not encrypt these files. On Windows, the launcher keeps account data in memory until you close it. The account screen indicates when storage is temporary.
+
+For details about what Microsoft provides during sign-in and what an application must do to use it, see Microsoft’s [device sign-in documentation](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-device-code) and [identity platform terms](https://learn.microsoft.com/en-us/legal/microsoft-identity-platform/terms-of-use).
 
 A launched game receives the profile and session information it needs. Game arguments can be visible to other software with sufficient access to your device. Mods, installers and external launchers can run with your permissions. Only run software you trust. Protect your operating system account and backups. The launcher filters known credentials from its session log, but games and mods can write separate logs containing personal details.
 
 ## Shared Data
 
-Microsoft sign-in opens Microsoft’s own page. Your password goes to Microsoft. The launcher requests Xbox sign-in and continued access to refresh the session. Microsoft, Xbox and Minecraft services receive authentication requests and identifiers to validate the account, check ownership and retrieve the profile. A browser may retain its own history, cookies and sign-in session. Copying a device code places it on your system clipboard, which may retain or sync clipboard history.
+For how Microsoft handles data when you sign in or use Xbox and Minecraft services, see the [Microsoft Privacy Statement](https://www.microsoft.com/privacy/privacystatement).
 
 Browsing, matching or installing content can send search terms, filters, project and version IDs, file hashes or fingerprints, and download requests to providers such as Modrinth, CurseForge, Feed The Beast, Technic, GitHub and their delivery networks. Preview images can contact their original hosts. A file hash may identify a mod you have installed. A selected folder or local save is not sent to the publisher.
 
 Game and runtime preparation contacts the relevant servers for version lists, libraries, assets, Java, loaders and checksums. Examples include Mojang, Fabric, Quilt, Forge, NeoForge and Maven repositories. Opening a web download hands the address to your browser. A game, mod, installer, multiplayer server or separate application such as Steam or Prism may independently contact other services.
 
-Network recipients can see connection details such as your IP address, request time, requested resource and software identification. They apply their own policies and may process information in other countries. The publisher cannot erase their records. See https://www.microsoft.com/privacy/privacystatement for Microsoft’s practices.
+Network recipients can see connection details such as your IP address, request time, requested resource and software identification. They apply their own policies and may process information in other countries. The publisher cannot erase their records.
 
 ## Access, Removal and Retention
 
@@ -42,7 +46,7 @@ You can decline sign-in, avoid optional network features or leave Java downloads
 
 ## Public Documents and Support
 
-These documents contain no publisher analytics, tracking pixels or sign-in forms. For GitHub’s practices, see the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+We do not collect tracking information when you read these documents. For GitHub’s practices, see the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 If you email support, your email provider and the publisher’s provider process your address, message and delivery information. The publisher uses that message only to respond, deletes it and the reply after handling the request, and keeps no separate customer record. Mail providers may retain copies under their policies. Do not send credentials or private files.
 
