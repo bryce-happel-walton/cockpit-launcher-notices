@@ -8,7 +8,7 @@ Bryce Happel Walton publishes Cockpit Launcher and is responsible for the launch
 
 ## Personal Data
 
-Cockpit Launcher collects and retains no launcher usage data. The launcher keeps local files on your device and contacts the providers needed for the features you use. Read the privacy statement for the details.
+Cockpit Launcher collects and retains no launcher usage or user data. All data is saved locally. Additional details in privacy policy.
 
 ## Sign In and Access
 
