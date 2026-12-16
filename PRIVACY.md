@@ -6,13 +6,13 @@ Publisher and privacy contact: Bryce Happel Walton · <bhappel@hentairacing.com>
 
 NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 
-## Your data and your rights
+## Your data and Your Rights
 
 Your data belongs to you. You keep your rights in your personal data, settings, saves and original content. Using Cockpit Launcher gives the publisher no ownership or right to reuse them. You decide what to keep, copy, export, share or delete. Games, mods, service accounts and other third-party content remain subject to their own licenses and terms.
 
 The publisher collects and retains no data from your use of the launcher. Your information is not uploaded to a publisher server. There is no publisher account, telemetry service, advertising profile, remote crash collection or cloud backup. The publisher does not sell your data, share it for targeted advertising or train models on it. The launcher works with data on your device and connects directly to outside services for features you use.
 
-## What stays on your device
+## Local Data
 
 Library discovery reads local game folders, installed versions, Steam library manifests and instance files to show games and launch choices. Preferences, selected profiles, local paths, play history, game files, mod metadata, worlds, screenshots, logs and backups can remain on your device. Downloads and file checks can create caches, temporary files and copies in your browser’s download folder.
 
@@ -20,7 +20,7 @@ When you add an account, the launcher uses a local identifier, profile name and 
 
 A launched game receives the profile and session information it needs. Game arguments can be visible to other software with sufficient access to your device. Mods, installers and external launchers can run with your permissions. Only run software you trust. Protect your operating system account and backups. The launcher filters known credentials from its session log, but games and mods can write separate logs containing personal details.
 
-## When information leaves the device
+## Shared Data
 
 Microsoft sign-in opens Microsoft’s own page. Your password goes to Microsoft. The launcher requests Xbox sign-in and continued access to refresh the session. Microsoft, Xbox and Minecraft services receive authentication requests and identifiers to validate the account, check ownership and retrieve the profile. A browser may retain its own history, cookies and sign-in session. Copying a device code places it on your system clipboard, which may retain or sync clipboard history.
 
@@ -30,7 +30,7 @@ Game and runtime preparation contacts the relevant servers for version lists, li
 
 Network recipients can see connection details such as your IP address, request time, requested resource and software identification. They apply their own policies and may process information in other countries. The publisher cannot erase their records. See https://www.microsoft.com/privacy/privacystatement for Microsoft’s practices.
 
-## Access, removal and retention
+## Access, Removal and Retention
 
 Use File → Minecraft accounts to inspect your linked profiles. Select an account, choose Remove and confirm. This removes the launcher’s local account entry and associated stored credentials on successful removal. Stop a running session first. Manage account permissions, corrections and revocation with Microsoft. Removing a local profile leaves the Microsoft account itself intact.
 
@@ -40,13 +40,13 @@ For a standard Linux installation, launcher state is under XDG_STATE_HOME/cockpi
 
 You can decline sign-in, avoid optional network features or leave Java downloads off. Launching Minecraft directly requires a Microsoft account with access to Java Edition. Your choices can limit what works. Review archives and logs before sharing. Other people’s information, server addresses and private paths can appear in them.
 
-## Public documents and support
+## Public Documents and Support
 
 These documents contain no publisher analytics, tracking pixels or sign-in forms. For GitHub’s practices, see the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 If you email support, your email provider and the publisher’s provider process your address, message and delivery information. The publisher uses that message only to respond, deletes it and the reply after handling the request, and keeps no separate customer record. Mail providers may retain copies under their policies. Do not send credentials or private files.
 
-## Questions and changes
+## Questions and Changes
 
 Contact bhappel@hentairacing.com to ask about access, correction, deletion, portability, restrictions or objections. The publisher cannot remotely retrieve or delete your local files. Applicable law may give you additional rights, including a complaint to a data protection authority. Children should involve a parent or guardian when required by law or a service’s account rules. The publisher does not seek information from children.
 
