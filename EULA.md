@@ -26,9 +26,11 @@ You retain your rights in your personal information and original work. The publi
 
 Installing a mod or loader can execute third-party software and change local files. Verify sources, check compatibility and back up saves. Inspect archives before sharing them. You control which games, installers, accounts and optional services you use.
 
-## Microsoft warranty and liability disclaimer
+## Our responsibility as publisher
 
-To the fullest extent permitted by applicable law, the publisher expressly disclaims on behalf of Microsoft all warranties and all liability in connection with Cockpit Launcher and its use, including its integration with Microsoft services. Microsoft makes no express, implied or statutory warranty for this application, including any warranty of merchantability, fitness for a particular purpose, title or non-infringement. Microsoft assumes no responsibility for launcher support, maintenance, loss of data, service interruptions or damages arising from the application.
+We publish and support Cockpit Launcher independently. We do not represent Microsoft or make commitments for it.
+
+To the fullest extent permitted by law, we expressly disclaim all warranties from Microsoft and all liability of Microsoft for Cockpit Launcher and its use, including its integration with Microsoft services. This disclaimer is part of our agreement with you. It does not change your separate agreements with Microsoft.
 
 Nothing in this agreement excludes rights or remedies that applicable law does not permit the parties to exclude. Any separate rights under your agreement with a service provider remain governed by that agreement.
 
